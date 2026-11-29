@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.1 - 2026-11-29
+
+### Security
+
+- Built with Go 1.27.4, which includes security fixes to cgo, the `go` command, the compiler, the linker, and the `net/http` package.
+
 ## v0.3.0 - 2026-11-01
 
 ### Changed
